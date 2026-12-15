@@ -1,0 +1,6 @@
+pipeline,description,split,images,instances,precision,recall,mAP50,mAP50_95
+A,naive fusion (optical R G + SAR),val,22104,190134,0.797,0.712,0.773,0.484
+A,naive fusion (optical R G + SAR),test,33938,300816,0.789,0.723,0.771,0.485
+B,A + M07 per-band L2 norm,test,33938,300816,0.787,0.717,0.766,0.480
+C,B + M37 spectral jitter,test,33938,300816,0.778,0.706,0.756,0.466
+HMSE,HMSE encoder as detection backbone,test,33938,300816,0.767,0.697,0.741,0.452

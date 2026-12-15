@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "HMSE: Hyperspectral Multimodal Scene Encoder"
+type: software
+authors:
+  - family-names: Madaan
+    given-names: Nishi
+    email: nishimaliknitj@gmail.com
+    affiliation: "Department of Computer Science and Engineering, Dr B R Ambedkar National Institute of Technology, Jalandhar, India"
+  - family-names: Dhir
+    given-names: Renu
+    affiliation: "Department of Computer Science and Engineering, Dr B R Ambedkar National Institute of Technology, Jalandhar, India"
+  - family-names: Sharma
+    given-names: Nonita
+    affiliation: "Department of Information Technology, Indira Gandhi Delhi Technical University for Women, Delhi, India"

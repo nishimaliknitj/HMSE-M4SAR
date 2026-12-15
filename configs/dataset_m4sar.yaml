@@ -1,0 +1,7 @@
+# M4-SAR YOLO-OBB dataset (optical R,G + SAR in the third channel)
+path: ./yolo_data
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names: ['bridge', 'harbor', 'oil tank', 'playground', 'airport', 'wind turbine']

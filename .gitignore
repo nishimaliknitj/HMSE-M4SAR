@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+yolo_data/
+yolo_data_*/
+pipeline_results/
+runs/
+weights/
+*.pt
+*.pth
+*.npy
+*.log
